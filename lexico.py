@@ -139,6 +139,8 @@ class AnalisadorLexico:
                 if not self._atual():
                     raise ErroLexico("comentário iniciado com '{' não foi fechado com '}'", lin, col)
                 self._avancar()  # consome '}'
+            elif c == "}":
+                raise ErroLexico("'}' sem '{' correspondente", self.linha, self.coluna)
             else:
                 return
 
@@ -180,8 +182,6 @@ class AnalisadorLexico:
 
         # Caractere inválido (inclui '!' e '=' isolados, '_' inicial etc.)
         self._avancar()
-        if c == "}":
-            raise ErroLexico("'}' sem '{' correspondente", lin, col)
         if c == "!":
             raise ErroLexico("'!' isolado; o único operador válido é '!='", lin, col)
         if c == "=":
