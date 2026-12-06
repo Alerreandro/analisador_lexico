@@ -1,0 +1,19 @@
+programa R02;
+procedimento semParametros();
+inicio
+fim;
+procedimento comParametros(x: inteiro, ok: booleano);
+inicio
+fim;
+funcao zero(): inteiro;
+inicio
+  retorne 0;
+fim;
+funcao maior(a: inteiro, b: inteiro): booleano;
+var r: booleano;
+inicio
+  r := a > b;
+  retorne r;
+fim;
+inicio
+fim.

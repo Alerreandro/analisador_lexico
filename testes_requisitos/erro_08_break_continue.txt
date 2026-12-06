@@ -1,0 +1,7 @@
+programa R08;
+inicio
+  enquanto verdadeiro faca
+  inicio
+    break
+  fim;
+fim.

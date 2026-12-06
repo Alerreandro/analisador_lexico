@@ -1,0 +1,6 @@
+programa R01;
+var a, b, c: inteiro;
+    flag, ativo: booleano;
+    total: inteiro;
+inicio
+fim.

@@ -1,0 +1,8 @@
+programa R06;
+var i: inteiro;
+inicio
+  enquanto i < 10
+  inicio
+    i := i + 1;
+  fim;
+fim.

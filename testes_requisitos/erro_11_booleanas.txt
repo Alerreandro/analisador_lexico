@@ -1,0 +1,6 @@
+programa R11;
+var a, b, c: inteiro;
+    r: booleano;
+inicio
+  r := a < b < c;
+fim.

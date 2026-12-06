@@ -1,0 +1,10 @@
+programa R08;
+var i: inteiro;
+inicio
+  enquanto verdadeiro faca
+  inicio
+    i := i + 1;
+    se i == 2 entao inicio continue; fim;
+    se i > 5 entao inicio break; fim;
+  fim;
+fim.

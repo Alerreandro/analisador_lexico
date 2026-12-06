@@ -1,0 +1,5 @@
+programa R09;
+var x: inteiro;
+inicio
+  escreva x;
+fim.

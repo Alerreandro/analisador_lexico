@@ -1,0 +1,6 @@
+programa R02;
+procedimento semParenteses;
+inicio
+fim;
+inicio
+fim.

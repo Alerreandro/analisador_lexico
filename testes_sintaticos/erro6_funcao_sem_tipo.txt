@@ -1,0 +1,7 @@
+programa P;
+funcao f(a: inteiro);
+inicio
+  retorne a;
+fim;
+inicio
+fim.

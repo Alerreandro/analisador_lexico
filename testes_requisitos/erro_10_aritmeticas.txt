@@ -1,0 +1,5 @@
+programa R10;
+var a, b: inteiro;
+inicio
+  a := b * + ;
+fim.

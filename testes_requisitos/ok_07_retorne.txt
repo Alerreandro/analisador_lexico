@@ -1,0 +1,11 @@
+programa R07;
+funcao dobro(n: inteiro): inteiro;
+inicio
+  retorne n * 2;
+fim;
+funcao positivo(n: inteiro): booleano;
+inicio
+  retorne n > 0;
+fim;
+inicio
+fim.

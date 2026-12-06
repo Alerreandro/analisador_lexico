@@ -1,0 +1,35 @@
+programa Modelo;
+var x, y: inteiro;
+    ok: booleano;
+{ procedimento sem parametros }
+procedimento saudacao();
+inicio
+  escreva(1);
+fim;
+procedimento mostra(v: inteiro);
+inicio
+  escreva(v);
+fim;
+funcao um(): inteiro;
+inicio
+  retorne 1;
+fim;
+funcao soma(a: inteiro, b: inteiro): inteiro;
+inicio
+  retorne a + b;
+fim;
+inicio
+  x := um();
+  y := soma(x, 3) * 2 - 4 / 2;
+  ok := y >= 3;
+  saudacao();
+  mostra(y);
+  enquanto ok faca
+  inicio
+    x := x + 1;
+    se x == 2 entao inicio continue; fim;
+    se x > 3 entao inicio break; fim
+    senao inicio escreva(x); fim;
+  fim;
+  escreva(verdadeiro);
+fim.

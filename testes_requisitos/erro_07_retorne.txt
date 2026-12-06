@@ -1,0 +1,7 @@
+programa R07;
+funcao dobro(n: inteiro): inteiro;
+inicio
+  retorne;
+fim;
+inicio
+fim.

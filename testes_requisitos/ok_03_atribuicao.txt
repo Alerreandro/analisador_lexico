@@ -1,0 +1,9 @@
+programa R03;
+var x, y: inteiro;
+    ok: booleano;
+inicio
+  x := 10;
+  y := x;
+  ok := falso;
+  ok := verdadeiro;
+fim.

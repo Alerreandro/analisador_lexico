@@ -1,0 +1,4 @@
+programa P;
+inicio
+  escreva(1);
+fim

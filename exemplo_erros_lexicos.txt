@@ -1,0 +1,8 @@
+programa Teste;
+var x: inteiro;
+inicio
+  x := 10 # 2;
+  se x = 3 entao inicio escreva(x); fim;
+  se x ! 4 entao inicio escreva(_y); fim;
+  { comentario sem fechar
+fim.

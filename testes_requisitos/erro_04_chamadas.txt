@@ -1,0 +1,7 @@
+programa R04;
+procedimento q(a: inteiro, b: inteiro);
+inicio
+fim;
+inicio
+  q(1, );
+fim.

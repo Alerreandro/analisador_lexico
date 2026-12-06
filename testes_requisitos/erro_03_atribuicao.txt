@@ -1,0 +1,5 @@
+programa R03;
+var x: inteiro;
+inicio
+  x 10;
+fim.

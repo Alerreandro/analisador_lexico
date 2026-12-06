@@ -1,0 +1,18 @@
+programa R04;
+var x: inteiro;
+procedimento p();
+inicio
+fim;
+procedimento q(a: inteiro, b: inteiro);
+inicio
+fim;
+funcao f(a: inteiro): inteiro;
+inicio
+  retorne a;
+fim;
+inicio
+  p();
+  q(1, x + 2);
+  x := f(3);
+  x := f(f(x)) * 2;
+fim.

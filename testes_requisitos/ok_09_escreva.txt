@@ -1,0 +1,11 @@
+programa R09;
+var x: inteiro;
+    ok: booleano;
+inicio
+  escreva(42);
+  escreva(verdadeiro);
+  escreva(falso);
+  escreva(x);
+  escreva(ok);
+  escreva(x + 1);
+fim.

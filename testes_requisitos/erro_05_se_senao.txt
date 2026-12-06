@@ -1,0 +1,6 @@
+programa R05;
+var x: inteiro;
+inicio
+  se x > 0 entao inicio x := 1; fim;
+  senao inicio x := 2; fim;
+fim.

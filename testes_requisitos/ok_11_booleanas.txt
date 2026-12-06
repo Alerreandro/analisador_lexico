@@ -1,0 +1,13 @@
+programa R11;
+var a, b: inteiro;
+    r: booleano;
+inicio
+  r := a == b;
+  r := a != b;
+  r := a > b;
+  r := a >= b;
+  r := a < b;
+  r := a <= b;
+  r := a + 1 > b * 2;
+  r := (a < b) == verdadeiro;
+fim.

@@ -1,0 +1,5 @@
+programa P;
+var a, b, c: booleano;
+inicio
+  a := a < b < c;
+fim.

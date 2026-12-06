@@ -1,0 +1,10 @@
+programa R06;
+var i: inteiro;
+inicio
+  i := 0;
+  enquanto i < 10 faca
+  inicio
+    i := i + 1;
+  fim;
+  enquanto falso faca inicio fim;
+fim.

@@ -1,0 +1,4 @@
+programa R01;
+var a, b inteiro;
+inicio
+fim.

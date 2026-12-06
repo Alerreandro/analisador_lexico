@@ -1,0 +1,7 @@
+programa Modelo;
+var x: inteiro;
+inicio
+  x := 1
+  se x > 0 entao x := 2;
+  escreva(x);
+fim.
