@@ -6,7 +6,7 @@ Dupla: **José Alerreandro Abreu Costa** e **Yasmin da Silva Muniz**
 
 Este projeto implementa as duas primeiras fases de um compilador para a linguagem
 simplificada definida no documento *Gramática LL1 de uma linguagem simplificada*
-(arquivo `Gram-ticaLL1.pdf`), produzido pela dupla:
+(arquivo `GramaticaLL1.pdf`), produzido pela dupla:
 
 1. **Análise léxica** (`lexico.py`): lê o código-fonte e o transforma em uma sequência
    de **tokens** (palavras reservadas, identificadores, números, operadores e
